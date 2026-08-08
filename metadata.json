@@ -1,0 +1,6 @@
+{
+  "name": "Sanctuary Interiors",
+  "description": "Sanctuary Interiors is an architectural interior design studio crafting bespoke residential, commercial, and turnkey spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
